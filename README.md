@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey all, I'm Anchor357 👋
 
-<!--
-**Anchor357/Anchor357** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer · speaks Latvian
 
-Here are some ideas to get you started:
+> Hello world! Getting better at Zig | Frontend engineer | TypeScript, React & Node.js ☕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I name my servers after Greek gods.
+- 🔭 Currently building a notes app
+- 🎯 Interested in open source and type systems
+- 🌱 Learning French and Korean
+- 📍 Based in Antwerp, Belgium
+- open source
+- type systems
+- developer tooling
+- 📚 Learning Go and Python
+- 🧪 Exploring automation
+
+_Cheers!_
